@@ -1,0 +1,11 @@
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: "rviz/RobotModel"
+      Enabled: true
+      Name: "RobotModel"
+  Global Options:
+    Fixed Frame: "base_link"
+  Window Geometry:
+    Width: 1280
+    Height: 720
